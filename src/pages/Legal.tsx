@@ -41,7 +41,7 @@ export function Legal() {
           <h2>Browser storage</h2>
           <p>
             The admin area stores an authentication token in your browser after
-            login. This authorizes administrative actions. Public pages do not
+            login. This authorises administrative actions. Public pages do not
             require an admin login.
           </p>
           <h2>External services</h2>

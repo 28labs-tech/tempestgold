@@ -48,7 +48,7 @@ export function AdminLogin() {
               Admin Portal
             </h1>
             <p className="text-gray-light text-sm leading-relaxed">
-              Authorized personnel only. This dashboard manages all Tempest Gold
+              Authorised personnel only. This dashboard manages all Tempest Gold
               content, listings, and market data.
             </p>
           </div>

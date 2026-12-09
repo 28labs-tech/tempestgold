@@ -396,13 +396,13 @@ export function Valuation() {
                     onClick={() => updateData("unit", "sqft")}
                     className={`px-4 py-2 rounded-md text-sm font-bold ${formData.unit === "sqft" ? "bg-gold-primary text-black-primary" : "bg-gray-dark text-gray-light"}`}
                   >
-                    sqft
+                    sq ft
                   </button>
                   <button
                     onClick={() => updateData("unit", "sqm")}
                     className={`px-4 py-2 rounded-md text-sm font-bold ${formData.unit === "sqm" ? "bg-gold-primary text-black-primary" : "bg-gray-dark text-gray-light"}`}
                   >
-                    sqm
+                    m²
                   </button>
                 </div>
               </div>

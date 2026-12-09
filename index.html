@@ -9,8 +9,29 @@
       content="Property intelligence, strategic advisory, valuations, market research and real estate solutions for informed decisions in Botswana."
     />
     <title>Tempest Gold Property | Real Estate Advisory Botswana</title>
+    <style>
+      #entry-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: grid;
+        place-items: center;
+        background: #191919;
+        animation: entry-splash-timeout 0s 8s forwards;
+      }
+      #entry-splash img {
+        width: clamp(96px, 22vw, 160px);
+        height: auto;
+      }
+      @keyframes entry-splash-timeout {
+        to { visibility: hidden; }
+      }
+    </style>
   </head>
   <body>
+    <div id="entry-splash" role="status" aria-label="Loading Tempest Gold Property">
+      <img src="/images/logo.png" alt="" fetchpriority="high" />
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/index.tsx"></script>
   </body>
