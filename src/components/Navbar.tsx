@@ -79,7 +79,7 @@ export function Navbar() {
           ))}
         </nav>
         <Link to="/contact" className="header-cta">
-          Speak to a Property Adviser{" "}
+          Speak to a Property Advisor{" "}
           <ArrowUpRight size={15} aria-hidden="true" />
         </Link>
         <button
@@ -110,7 +110,7 @@ export function Navbar() {
             </Link>
           ))}
           <Link to="/contact" className="button-gold">
-            Speak to a Property Adviser <ArrowUpRight size={18} />
+            Speak to a Property Advisor <ArrowUpRight size={18} />
           </Link>
           <Link to="/admin/login" className="mobile-admin">
             Admin login

@@ -63,9 +63,10 @@ export function Home() {
             <em>Strategic And Transaction Advisory</em>
           </h1>
           <p className="hero-description">
-            Tempest Gold delivers real estate advisory, valuation, market
-            intelligence and property solutions that support informed
-            decisions, sustainable value creation and strategic investment.
+            Tempest Gold delivers Real Estate Advisory, Property Valuations,
+            Sales and Lettings and Market and Feasibility Research Solutions
+            that support Informed Decisions, Sustainable Value Creation and
+            Strategic Investment Solutions for Our Clients.
           </p>
           <div className="button-row">
             <Link to="/contact" className="button-gold">
