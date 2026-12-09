@@ -51,7 +51,7 @@ export function NewsletterForm() {
         }
       }}
     >
-      <h2>Property intelligence, delivered</h2>
+      <h2>Subscribe to Property Insights</h2>
       <p>
         Subscribe for Tempest Gold research, market reports and property
         insights.
@@ -82,8 +82,8 @@ export function NewsletterForm() {
       <label className="consent-label">
         <input name="consent" type="checkbox" required />
         <span>
-          <strong>Required.</strong> {newsletterConsent}{" "}
-          <Link to="/privacy">Privacy Notice</Link>
+          <strong>Required.</strong> {newsletterConsent.slice(0, -"Privacy Notice.".length)}
+          <Link className="newsletter-privacy-link" to="/privacy">Privacy Notice</Link>.
         </span>
       </label>
       <label className="consent-label">
@@ -113,13 +113,6 @@ export function NewsletterForm() {
           not joined a live mailing list.
         </p>
       )}
-      <p className="muted-small">
-        To withdraw consent, email{" "}
-        <a href="mailto:info@tempestgold.online?subject=Unsubscribe%20request">
-          info@tempestgold.online
-        </a>
-        .
-      </p>
     </form>
   );
 }

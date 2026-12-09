@@ -4,6 +4,7 @@ import { ArrowUpRight, Download } from "lucide-react";
 import { useCollection } from "../hooks/useCollection";
 import { insightCategories } from "../data/consultancy";
 import { SeoHead } from "../components/SeoHead";
+import { NewsletterForm } from "../components/NewsletterForm";
 import { EmptyState, FinalCta } from "../components/Consultancy";
 export interface Insight {
   id?: string;
@@ -141,6 +142,9 @@ export function Research() {
             }
           />
         )}
+      </section>
+      <section className="site-container section-pad pt-0" aria-label="Newsletter">
+        <NewsletterForm />
       </section>
       <FinalCta />
     </>

@@ -79,10 +79,6 @@ export function Home() {
               View Our Insights <ArrowUpRight size={17} />
             </Link>
           </div>
-          <div className="hero-foot">
-            <span>Real insight. Lasting value.</span>
-            <span>People · Places · Potential</span>
-          </div>
         </div>
       </section>
       <div className="credibility-bar" aria-label="Tempest Gold credentials">

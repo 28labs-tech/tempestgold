@@ -60,7 +60,7 @@ export function Navbar() {
         <Link to="/" className="brand" aria-label="Tempest Gold Property home">
           <img src="/images/logo.png" alt="" width="34" height="34" />
           <span>
-            TEMPEST GOLD<small>PROPERTY</small>
+            TEMPEST GOLD
           </span>
         </Link>
         <nav aria-label="Primary navigation" className="desktop-nav">

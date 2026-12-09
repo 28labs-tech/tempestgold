@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
+import { Linkedin } from "lucide-react";
 import { SeoHead } from "../components/SeoHead";
 import { SectionHeading, FinalCta } from "../components/Consultancy";
-import { differentiators, sectors, companyContact } from "../data/consultancy";
+import { differentiators, sectors } from "../data/consultancy";
 export function About() {
   return (
     <>
@@ -79,7 +80,7 @@ export function About() {
         <div className="site-container leadership-profile-grid">
           <div>
             <p className="eyebrow">Founder and Managing Director</p>
-            <h2>Dr Neltah Tshepiso Mokgware-Monosi</h2>
+            <h2>Dr Neltah Tshepiso Mokgware-Monosi, PhD</h2>
           </div>
           <div>
             <p>
@@ -95,6 +96,15 @@ export function About() {
               property decisions.
             </p>
             <a
+              href="https://www.linkedin.com/in/dr-neltah-mokgware-monosi-phd?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              target="_blank"
+              rel="noreferrer"
+              className="leadership-linkedin"
+              aria-label="Dr Mokgware-Monosi on LinkedIn (opens in a new tab)"
+            >
+              <Linkedin size={19} aria-hidden="true" />
+            </a>
+            <a
               href="/documents/Tempest-Gold-Company-Profile-2026.pdf"
               target="_blank"
               rel="noreferrer"
@@ -103,18 +113,6 @@ export function About() {
               View the Company Profile →
             </a>
           </div>
-        </div>
-      </section>
-      <section className="section-pad site-container pt-0">
-        <div className="info-panel">
-          <h2>Professional information</h2>
-          <p>
-            {companyContact.registration}
-          </p>
-          {companyContact.credentials?.map((c) => <p key={c}>{c}</p>)}
-          <Link to="/team" className="text-link">
-            Our Team →
-          </Link>
         </div>
       </section>
       <FinalCta />

@@ -1,11 +1,9 @@
 import { Link } from "react-router-dom";
 import { companyContact, services } from "../data/consultancy";
-import { NewsletterForm } from "./NewsletterForm";
 export function Footer() {
   return (
     <footer className="site-footer">
       <div className="site-container">
-        <NewsletterForm />
         <div className="footer-grid">
           <div className="footer-brand">
             <Link to="/" className="brand">
@@ -55,7 +53,17 @@ export function Footer() {
           <div>
             <h2>Contact</h2>
             <p>Botswana</p>
-            {companyContact.address && <p>{companyContact.address}</p>}
+            {companyContact.address && (
+              <a
+                className="address-map-link"
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(companyContact.address)}`}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`${companyContact.address} (opens Google Maps in a new tab)`}
+              >
+                {companyContact.address}
+              </a>
+            )}
             {companyContact.phones?.map((phone) => (
               <a key={phone} href={`tel:${phone.replace(/\s/g, "")}`}>
                 {phone}
@@ -66,7 +74,7 @@ export function Footer() {
                 {companyContact.email}
               </a>
             )}
-            <Link to="/contact">Speak to a Property Adviser</Link>
+            <Link to="/contact">Speak to a Property Advisor</Link>
             {!!companyContact.locations?.length && (
               <>
                 <h2>Locations</h2>
@@ -75,11 +83,6 @@ export function Footer() {
                 ))}
               </>
             )}
-            <h2>Professional information</h2>
-            <p>{companyContact.registration}</p>
-            {companyContact.credentials?.map((c) => (
-              <p key={c}>{c}</p>
-            ))}
           </div>
         </div>
         <div className="footer-bottom">

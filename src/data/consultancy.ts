@@ -7,7 +7,6 @@ import {
   HardHat,
   BriefcaseBusiness,
   Wrench,
-  Cpu,
 } from "lucide-react";
 
 export const positioning =
@@ -17,7 +16,7 @@ export const introduction =
 export const services = [
   {
     slug: "real-estate-advisory",
-    title: "Real Estate & Transaction Advisory",
+    title: "Real Estate and Transaction Advisory",
     icon: BriefcaseBusiness,
     description:
       "Independent commercial advice for acquisitions, disposals, negotiations, investment decisions and property transactions.",
@@ -129,21 +128,6 @@ export const services = [
       "Property marketing",
       "Sales and leasing support",
       "Transaction coordination",
-    ],
-  },
-  {
-    slug: "proptech-digital-solutions",
-    title: "PropTech & Digital Property Solutions",
-    icon: Cpu,
-    description:
-      "Property-focused digital solutions and advisory support for better information, processes and stakeholder experience.",
-    audience: "Property businesses, owners, managers, institutions and built-environment teams exploring digital improvement.",
-    value: "Helps define practical technology requirements around property information, operations and decision-making.",
-    engagement: "Describe the property process, information gap or user need that a digital solution should address.",
-    focus: [
-      "Digital property processes",
-      "Property information solutions",
-      "Technology requirements and advisory",
     ],
   },
 ];

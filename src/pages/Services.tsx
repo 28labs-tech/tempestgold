@@ -8,7 +8,7 @@ export function Services() {
     <>
       <SeoHead
         title="Real Estate Advisory Services Botswana | Tempest Gold Property"
-        description="Real estate advisory, valuations, market intelligence, feasibility, property and facilities management, project management, transactions and PropTech in Botswana."
+        description="Real estate advisory, valuations, market intelligence, feasibility, property and facilities management, project management, and transactions in Botswana."
         url="/services"
       />
       <ServicesContent />

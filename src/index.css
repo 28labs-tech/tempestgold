@@ -184,6 +184,29 @@ main:focus {
 .brand img {
   object-fit: contain;
 }
+.site-header .brand {
+  color: #D4B45C;
+}
+.leadership-linkedin {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-right: 14px;
+  border-radius: 6px;
+  background: #0a66c2;
+  color: #fff;
+  vertical-align: middle;
+}
+.newsletter-privacy-link,
+.site-footer .address-map-link {
+  color: var(--color-gold-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.newsletter-privacy-link {
+  font-weight: 600;
+}
 .brand span {
   font-family: "Playfair Display", serif;
   font-size: 17px;
