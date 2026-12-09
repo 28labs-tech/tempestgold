@@ -271,7 +271,7 @@ export function Valuation() {
               </p>
               <button
                 onClick={handleNext}
-                className="bg-gold-primary text-black-primary px-10 py-4 rounded-lg font-bold text-lg hover:bg-gold-light transition-colors inline-flex items-center gap-2"
+                className="bg-gold-primary text-white-accent px-10 py-4 rounded-lg font-bold text-lg hover:bg-gold-light transition-colors inline-flex items-center gap-2"
               >
                 Discuss Your Property Needs <ArrowRight size={20} />
               </button>
@@ -344,14 +344,14 @@ export function Valuation() {
                 aria-label="Property address or city in Botswana"
                 value={formData.location}
                 onChange={(e) => updateData("location", e.target.value)}
-                className="w-full bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-3xl md:text-4xl text-white-accent py-4 placeholder-gray-dark outline-none transition-colors"
+                className="w-full bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-3xl md:text-4xl text-white-accent py-4 placeholder-gray-light outline-none transition-colors"
               />
 
               <div className="mt-12">
                 <button
                   onClick={handleNext}
                   disabled={!formData.location}
-                  className="bg-gold-primary disabled:opacity-50 disabled:cursor-not-allowed text-black-primary px-8 py-3 rounded-lg font-bold flex items-center gap-2"
+                  className="bg-gold-primary disabled:opacity-50 disabled:cursor-not-allowed text-white-accent px-8 py-3 rounded-lg font-bold flex items-center gap-2"
                 >
                   Continue <ArrowRight size={18} />
                 </button>
@@ -388,19 +388,19 @@ export function Valuation() {
                   min="1"
                   value={formData.size}
                   onChange={(e) => updateData("size", e.target.value)}
-                  className="w-full max-w-[200px] bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-4xl md:text-6xl text-white-accent py-4 placeholder-gray-dark outline-none transition-colors"
+                  className="w-full max-w-[200px] bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-4xl md:text-6xl text-white-accent py-4 placeholder-gray-light outline-none transition-colors"
                 />
 
                 <div className="flex gap-2 mb-4">
                   <button
                     onClick={() => updateData("unit", "sqft")}
-                    className={`px-4 py-2 rounded-md text-sm font-bold ${formData.unit === "sqft" ? "bg-gold-primary text-black-primary" : "bg-gray-dark text-gray-light"}`}
+                    className={`px-4 py-2 rounded-md text-sm font-bold ${formData.unit === "sqft" ? "bg-gold-primary text-white-accent" : "bg-gray-dark text-gray-light"}`}
                   >
                     sq ft
                   </button>
                   <button
                     onClick={() => updateData("unit", "sqm")}
-                    className={`px-4 py-2 rounded-md text-sm font-bold ${formData.unit === "sqm" ? "bg-gold-primary text-black-primary" : "bg-gray-dark text-gray-light"}`}
+                    className={`px-4 py-2 rounded-md text-sm font-bold ${formData.unit === "sqm" ? "bg-gold-primary text-white-accent" : "bg-gray-dark text-gray-light"}`}
                   >
                     m²
                   </button>
@@ -410,7 +410,7 @@ export function Valuation() {
                 <button
                   onClick={handleNext}
                   disabled={!formData.size}
-                  className="bg-gold-primary disabled:opacity-50 text-black-primary px-8 py-3 rounded-lg font-bold flex items-center gap-2"
+                  className="bg-gold-primary disabled:opacity-50 text-white-accent px-8 py-3 rounded-lg font-bold flex items-center gap-2"
                 >
                   Continue <ArrowRight size={18} />
                 </button>
@@ -480,13 +480,13 @@ export function Valuation() {
                 aria-label="Year built, if known"
                 value={formData.yearBuilt}
                 onChange={(e) => updateData("yearBuilt", e.target.value)}
-                className="w-full max-w-[200px] bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-4xl md:text-6xl text-white-accent py-4 placeholder-gray-dark outline-none transition-colors"
+                className="w-full max-w-[200px] bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-4xl md:text-6xl text-white-accent py-4 placeholder-gray-light outline-none transition-colors"
               />
 
               <div className="mt-12">
                 <button
                   onClick={handleNext}
-                  className="bg-gold-primary disabled:opacity-50 text-black-primary px-8 py-3 rounded-lg font-bold flex items-center gap-2"
+                  className="bg-gold-primary disabled:opacity-50 text-white-accent px-8 py-3 rounded-lg font-bold flex items-center gap-2"
                 >
                   Continue <ArrowRight size={18} />
                 </button>
@@ -577,7 +577,7 @@ export function Valuation() {
                     <button
                       key={feat}
                       onClick={() => toggleFeature(feat)}
-                      className={`px-6 py-3 rounded-full border-2 text-sm font-medium transition-all ${isSelected ? "border-gold-primary bg-gold-primary text-black-primary" : "border-gray-medium bg-transparent text-white-accent hover:border-gray-light"}`}
+                      className={`px-6 py-3 rounded-full border-2 text-sm font-medium transition-all ${isSelected ? "border-gold-primary bg-gold-primary text-white-accent" : "border-gray-medium bg-transparent text-white-accent hover:border-gray-light"}`}
                     >
                       {feat}
                     </button>
@@ -586,7 +586,7 @@ export function Valuation() {
               </div>
               <button
                 onClick={handleNext}
-                className="bg-gold-primary text-black-primary px-8 py-3 rounded-lg font-bold flex items-center gap-2"
+                className="bg-gold-primary text-white-accent px-8 py-3 rounded-lg font-bold flex items-center gap-2"
               >
                 Continue <ArrowRight size={18} />
               </button>
@@ -647,7 +647,7 @@ export function Valuation() {
               <div className="mt-12 flex gap-4">
                 <button
                   onClick={handleNext}
-                  className="bg-gold-primary text-black-primary px-8 py-3 rounded-lg font-bold flex items-center gap-2"
+                  className="bg-gold-primary text-white-accent px-8 py-3 rounded-lg font-bold flex items-center gap-2"
                 >
                   Continue <ArrowRight size={18} />
                 </button>
@@ -687,13 +687,13 @@ export function Valuation() {
                 aria-label="Expected valuation range in Pula, optional"
                 value={formData.budget}
                 onChange={(e) => updateData("budget", e.target.value)}
-                className="w-full bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-3xl md:text-4xl text-white-accent py-4 placeholder-gray-dark outline-none transition-colors"
+                className="w-full bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-3xl md:text-4xl text-white-accent py-4 placeholder-gray-light outline-none transition-colors"
               />
 
               <div className="mt-12 flex gap-4">
                 <button
                   onClick={handleNext}
-                  className="bg-gold-primary text-black-primary px-8 py-3 rounded-lg font-bold flex items-center gap-2"
+                  className="bg-gold-primary text-white-accent px-8 py-3 rounded-lg font-bold flex items-center gap-2"
                 >
                   Continue <ArrowRight size={18} />
                 </button>
@@ -734,7 +734,7 @@ export function Valuation() {
                   autoComplete="name"
                   value={formData.name}
                   onChange={(e) => updateData("name", e.target.value)}
-                  className="w-full bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-xl md:text-2xl text-white-accent py-3 placeholder-gray-dark outline-none transition-colors"
+                  className="w-full bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-xl md:text-2xl text-white-accent py-3 placeholder-gray-light outline-none transition-colors"
                 />
 
                 <input
@@ -744,7 +744,7 @@ export function Valuation() {
                   autoComplete="email"
                   value={formData.email}
                   onChange={(e) => updateData("email", e.target.value)}
-                  className="w-full bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-xl md:text-2xl text-white-accent py-3 placeholder-gray-dark outline-none transition-colors"
+                  className="w-full bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-xl md:text-2xl text-white-accent py-3 placeholder-gray-light outline-none transition-colors"
                 />
 
                 <input
@@ -754,7 +754,7 @@ export function Valuation() {
                   autoComplete="tel"
                   value={formData.phone}
                   onChange={(e) => updateData("phone", e.target.value)}
-                  className="w-full bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-xl md:text-2xl text-white-accent py-3 placeholder-gray-dark outline-none transition-colors"
+                  className="w-full bg-transparent border-b-2 border-gray-medium focus:border-gold-primary text-xl md:text-2xl text-white-accent py-3 placeholder-gray-light outline-none transition-colors"
                 />
               </div>
               <label className="consent-label mt-6">
@@ -785,7 +785,7 @@ export function Valuation() {
                   disabled={
                     !formData.name || !formData.email || !consent || sending
                   }
-                  className="bg-gold-primary disabled:opacity-50 text-black-primary px-10 py-4 rounded-lg font-bold text-lg flex items-center gap-2 hover:bg-gold-light transition-colors"
+                  className="bg-gold-primary disabled:opacity-50 text-white-accent px-10 py-4 rounded-lg font-bold text-lg flex items-center gap-2 hover:bg-gold-light transition-colors"
                 >
                   Request a Consultation
                 </button>

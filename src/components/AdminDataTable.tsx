@@ -150,7 +150,7 @@ export function AdminDataTable({
         </div>
         <button
           onClick={handleCreate}
-          className="bg-gold-primary text-black-primary px-4 py-2 rounded-lg font-medium flex items-center gap-2 hover:bg-gold-light transition-colors text-sm"
+          className="bg-gold-primary text-white-accent px-4 py-2 rounded-lg font-medium flex items-center gap-2 hover:bg-gold-light transition-colors text-sm"
         >
           <Plus size={16} /> Add New
         </button>
@@ -228,7 +228,7 @@ export function AdminDataTable({
               <button
                 onClick={handleSave}
                 disabled={saving}
-                className="px-6 py-2.5 rounded-lg bg-gold-primary text-black-primary font-medium hover:bg-gold-light transition-colors text-sm disabled:opacity-50 flex items-center gap-2"
+                className="px-6 py-2.5 rounded-lg bg-gold-primary text-white-accent font-medium hover:bg-gold-light transition-colors text-sm disabled:opacity-50 flex items-center gap-2"
               >
                 {saving && <Loader2 size={16} className="animate-spin" />}
                 {saving ? "Saving..." : "Save"}

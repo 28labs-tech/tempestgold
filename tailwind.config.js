@@ -14,7 +14,7 @@ export default {
           light: 'var(--color-gold-light)',
         },
         black: {
-          primary: 'var(--color-black-primary)',
+          primary: 'var(--color-surface)',
         },
         gray: {
           dark: 'var(--color-gray-dark)',
@@ -22,7 +22,7 @@ export default {
           light: 'var(--color-gray-light)',
         },
         white: {
-          accent: 'var(--color-white-accent)',
+          accent: 'var(--color-ink)',
         }
       },
       fontFamily: {

@@ -40,7 +40,7 @@ export function AdminLogin() {
 
           <div className="mb-8">
             <div className="w-12 h-12 bg-gold-primary rounded-sm flex items-center justify-center mb-6">
-              <span className="font-serif font-bold text-black-primary text-2xl">
+              <span className="font-serif font-bold text-white-accent text-2xl">
                 T
               </span>
             </div>
@@ -70,7 +70,7 @@ export function AdminLogin() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="admin@tempestgold.com"
-                className="w-full bg-transparent border border-gray-medium rounded-lg px-4 py-3.5 text-white-accent placeholder-gray-dark focus:outline-none focus:border-gold-primary transition-colors"
+                className="w-full bg-transparent border border-gray-medium rounded-lg px-4 py-3.5 text-white-accent placeholder-gray-light focus:outline-none focus:border-gold-primary transition-colors"
                 required
                 autoFocus
               />
@@ -85,7 +85,7 @@ export function AdminLogin() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Enter your password"
-                  className="w-full bg-transparent border border-gray-medium rounded-lg px-4 py-3.5 pr-12 text-white-accent placeholder-gray-dark focus:outline-none focus:border-gold-primary transition-colors"
+                  className="w-full bg-transparent border border-gray-medium rounded-lg px-4 py-3.5 pr-12 text-white-accent placeholder-gray-light focus:outline-none focus:border-gold-primary transition-colors"
                   required
                 />
                 <button
@@ -101,7 +101,7 @@ export function AdminLogin() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-gold-primary text-black-primary font-bold py-4 rounded-lg hover:bg-gold-light transition-colors disabled:opacity-50 text-sm uppercase tracking-wider"
+              className="w-full bg-gold-primary text-white-accent font-bold py-4 rounded-lg hover:bg-gold-light transition-colors disabled:opacity-50 text-sm uppercase tracking-wider"
             >
               {loading ? "Authenticating..." : "Sign In to Dashboard"}
             </button>

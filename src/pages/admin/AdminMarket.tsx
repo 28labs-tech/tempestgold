@@ -159,7 +159,7 @@ export function AdminMarket() {
             onClick={() => { setActiveTab(ec.key); setCreating(false); setEditing(null); }}
             className={`whitespace-nowrap px-4 py-2 rounded-full text-sm font-medium transition-colors border ${
               activeTab === ec.key
-                ? 'bg-gold-primary text-black-primary border-gold-primary'
+                ? 'bg-gold-primary text-white-accent border-gold-primary'
                 : 'bg-transparent text-gray-light border-gray-medium hover:border-white-accent hover:text-white-accent'
             }`}>
             {ec.label}
@@ -172,7 +172,7 @@ export function AdminMarket() {
         <h2 className="font-serif text-xl text-white-accent">{current.label}</h2>
         <button
           onClick={handleCreate}
-          className="bg-gold-primary text-black-primary px-4 py-2 rounded-lg font-medium flex items-center gap-2 hover:bg-gold-light transition-colors text-sm">
+          className="bg-gold-primary text-white-accent px-4 py-2 rounded-lg font-medium flex items-center gap-2 hover:bg-gold-light transition-colors text-sm">
           <Plus size={16} /> Add {current.label}
         </button>
       </div>
@@ -208,7 +208,7 @@ export function AdminMarket() {
             </div>
             <div className="flex justify-end gap-3 mt-8">
               <button onClick={() => { setCreating(false); setEditing(null); }} className="px-6 py-2.5 rounded-lg border border-gray-medium text-gray-light hover:text-white-accent text-sm">Cancel</button>
-              <button onClick={handleSave} disabled={saving} className="px-6 py-2.5 rounded-lg bg-gold-primary text-black-primary font-medium hover:bg-gold-light text-sm disabled:opacity-50 flex items-center gap-2">
+              <button onClick={handleSave} disabled={saving} className="px-6 py-2.5 rounded-lg bg-gold-primary text-white-accent font-medium hover:bg-gold-light text-sm disabled:opacity-50 flex items-center gap-2">
                 {saving && <Loader2 size={16} className="animate-spin" />}
                 {saving ? 'Saving...' : 'Save'}
               </button>
