@@ -58,11 +58,9 @@ export function Home() {
             <MapPin size={14} aria-hidden="true" /> Gaborone · Botswana · Africa
           </p>
           <h1>
-            Property Intelligence.
+            Property Market Research,
             <br />
-            Strategic Advisory.
-            <br />
-            <em>Real Results.</em>
+            <em>Strategic And Transaction Advisory</em>
           </h1>
           <p className="hero-description">
             Tempest Gold delivers real estate advisory, valuation, market
