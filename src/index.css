@@ -159,9 +159,9 @@ main:focus {
   position: fixed;
   inset: 0 0 auto;
   z-index: 50;
-  background: #191919f2;
-  border-bottom: 1px solid #ffffff18;
-  backdrop-filter: blur(16px);
+  background: #191919;
+  border-bottom: 1px solid #ffffff26;
+  box-shadow: 0 8px 28px #0003, inset 0 1px 0 #ffffff14;
 }
 .header-inner {
   min-height: 92px;
@@ -267,6 +267,18 @@ main:focus {
 .mobile-nav .mobile-admin {
   font-size: 12px;
   color: #aaa;
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .site-header {
+    background: linear-gradient(180deg, #252525b8, #191919c9);
+    -webkit-backdrop-filter: blur(20px) saturate(145%);
+    backdrop-filter: blur(20px) saturate(145%);
+  }
+  .mobile-nav {
+    background: #191919e8;
+    -webkit-backdrop-filter: blur(24px) saturate(125%);
+    backdrop-filter: blur(24px) saturate(125%);
+  }
 }
 .eyebrow {
   color: #d4af37;
